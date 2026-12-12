@@ -6,7 +6,8 @@ def show_intro():
     print("You wake up in a locked room.")
     print("You need to find a way to escape.")
     print()
-
+    
+    
 
 def play_room():
     has_key = False
@@ -17,6 +18,7 @@ def play_room():
         print("1. Check the door")
         print("2. Look under the table")
         print("3. Look at the window")
+        print(" to get a hint type: hit")
 
         choice = input("Choose 1, 2, or 3: ")
 
@@ -26,6 +28,7 @@ def play_room():
                 print("You use the key.")
                 print("The door opens!")
                 print("!congratulations! You escaped the room!")
+
                 return
             else:
                 print()
@@ -43,6 +46,9 @@ def play_room():
         elif choice == "3":
             print()
             print("The window is too high to reach.")
+        elif choice == "hint":
+            print()
+            print(" your hind: fint hte key first")
 
         else:
             print()
